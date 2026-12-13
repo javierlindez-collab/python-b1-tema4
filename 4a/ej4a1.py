@@ -38,9 +38,16 @@ list_2 = [4, 5, 6, 7, 8]
 
 
 def find_intersection(list_1, list_2):
-    # Write here your code
-    pass
+    """
+    Intersección de dos listas
+    """
 
+    set_lista_1 = set(list_1)  # Con set() convertimos las listas en conjuntos
+    set_lista_2 = set(list_2)
+    # El operador & realiza la operación AND sobre conjuntos (o bit a bit)
+    interseccion = list(set_lista_1 & set_lista_2)  
+    
+    return interseccion
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script

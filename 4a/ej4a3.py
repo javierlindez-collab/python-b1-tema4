@@ -37,8 +37,12 @@ Exemple:
 
 
 def descending_list_iterator(numbers_list):
-    # Write here your code
-    pass
+    """
+    A partir de una lista de números, retorna un iterador que genera la lista de números de mayor a menor
+    """
+    
+    numbers_list.sort(reverse = True)  # Ordena la lista en orden descendente
+    return iter(numbers_list)  # Retorna un iterador sobre la lista de números
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
