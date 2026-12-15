@@ -51,15 +51,17 @@ Exemple:
 
 def average_score_ram(scores_dict):
     # Store the dictionary in RAM
-    # Write here your code
-    pass
-
+    suma_calificaciones = 0.0
+    for calificacion in scores_dict.values():
+        suma_calificaciones += calificacion
+    return suma_calificaciones / len(scores_dict)
 
 def average_score_heap(scores_dict):
     # Store the dictionary in Heap    
     score_list = list(scores_dict.values())
     # You should correct and overwrite something in the following line.
-    heap_average = sum(score_list) 
+    #heap_average = sum(score_list) 
+    heap_average = sum(score_list) / len(score_list)  # Divido la suma de calificaciones entre el número de alumnos
     return heap_average
 
 

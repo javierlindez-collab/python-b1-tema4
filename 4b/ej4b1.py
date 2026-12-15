@@ -45,17 +45,19 @@ Exemple:
 
 def squared_sum_ram(numbers_list):
     # Store the list in RAM
-    # Write here your code
-    pass
+    ram_sum = 0
+    for num in numbers_list:
+        ram_sum += num ** 2
+    return ram_sum
 
 
 def squared_sum_heap(numbers_list):
     # Store the list in Heap
     # You should correct and overwrite something in the following line.
-    squared_sum_list = [num**1 for num in numbers_list]
+    # squared_sum_list = [num**1 for num in numbers_list]  # Comento la línea con error
+    squared_sum_list = [num**2 for num in numbers_list]  # Sustituyo num**1 por num**2 para elevar num al cuadrado
     heap_sum = sum(squared_sum_list)
     return heap_sum
-
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # # Si vols provar el teu codi, descomenta les línies següents i executa l'script
