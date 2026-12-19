@@ -93,7 +93,7 @@ class Person:
     # Method that returns the description of the person
     def describe(self):
         # Write here your code
-        pass
+        return f"{self.name} is {self.age} years old."
 
 
 # Class that represents a student
@@ -101,13 +101,13 @@ class Student(Person):
     # Constructor
     def __init__(self, name, age, major):
         # Write here your code
-        pass
+        super().__init__(name, age)
+        self.major = major
 
     # Method that returns the description of the student
     def describe(self):
         # Write here your code
-        pass
-
+        return f"{super().describe()} " + f"Studies {self.major}."
 
 person_1 = Person("Juan", 30)
 student_1 = Student("Ana", 25, "Systems Engineering")
